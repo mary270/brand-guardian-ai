@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+chroma_db/
+.env
+*.mp3
+*.mp4
+*.wav
+*.webm
+.streamlit/secrets.toml
